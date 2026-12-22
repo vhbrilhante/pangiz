@@ -2,7 +2,9 @@
 
 App de finanças pessoais que responde uma pergunta: **quanto posso investir, e em que mês?**
 
-PWA em Next.js + TypeScript + Tailwind. Os dados ficam no `localStorage` do aparelho por enquanto.
+**projeto pessoal** · Next.js, TypeScript, Tailwind · [ver no ar](https://vhbrilhante.github.io/pangiz/) · [portfólio](https://vhbrilhante.github.io/portifolio/)
+
+É um PWA. Os dados ficam no `localStorage` do aparelho por enquanto.
 
 ## Rodar
 
